@@ -1,0 +1,15 @@
+type: hyperskill
+title: Dog Glossary
+language: English
+summary: "<p>Isn’t it nice to see pictures of cute dogs on the Internet? In this project,\
+  \ create a page to show random dog pictures and a list of dog breeds using a public\
+  \ API. Practice handling APIs, HTML &amp; JS to build a web page.</p>"
+programming_language: JavaScript
+content:
+  - Dog Glossary
+  - Topics
+additional_files:
+  - name: package.json
+    visible: true
+mode: Study
+yaml_version: 5

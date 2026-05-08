@@ -1,0 +1,3 @@
+function convertToNumber(arrayOfString) {
+   return ...;
+}

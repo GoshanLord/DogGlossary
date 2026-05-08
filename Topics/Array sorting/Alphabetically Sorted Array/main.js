@@ -1,0 +1,1 @@
+let colors = ['green', 'red', 'yellow', 'orange', 'black'];
